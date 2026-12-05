@@ -1,6 +1,6 @@
 plugins {
     id("java-gradle-plugin")
-    id("maven-publish")
+    id("com.gradle.plugin-publish") version "2.2.1"
 }
 
 group = "io.sugar"
