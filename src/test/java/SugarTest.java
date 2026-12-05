@@ -166,7 +166,7 @@ class SugarTest {
         assertInterpolates("Complex challenge", expected, result);
     }
 
-    @SuppressWarnings("ConstantValue")
+    @SuppressWarnings({"ConstantValue", "DataFlowIssue"})
     @Test
     void multiLineAndSpecialChars() {
         String val = "Tab\tTest";
