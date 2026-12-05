@@ -32,6 +32,13 @@ tasks.withType<JavaCompile>().configureEach {
     }
 }
 
+tasks.withType<Javadoc>().configureEach {
+    val javadocOptions = options as StandardJavadocDocletOptions
+    javacExports.forEach {
+        javadocOptions.addStringOption("-add-exports", "$it=ALL-UNNAMED")
+    }
+}
+
 dependencies {
     compileOnly("org.jetbrains:annotations:24.1.0")
     testImplementation("org.junit.jupiter:junit-jupiter:5.10.0")
